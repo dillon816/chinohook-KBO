@@ -1,4 +1,6 @@
 .venv/
 __pycache__/
 *.db
+chinook/data/
 kbo/data_complet/
+kbo/data_echantillon/
